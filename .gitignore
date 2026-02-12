@@ -1,0 +1,20 @@
+# Monitor state file
+.monitor_toggle_state
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+*~
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
